@@ -1,0 +1,10 @@
+from django.core.management.base import BaseCommand
+
+
+class Command(BaseCommand):
+    help = "Genera archivos de salida desde el proyecto Django"
+
+    def handle(self, *args, **options):
+        # Aquí puedes consultar tus modelos de Django o ejecutar tu lógica
+        # y escribir los archivos en la raíz del proyecto (ej. claro_video(peru).xml / claro_video(peru).m3u)
+        self.stdout.write(self.style.SUCCESS("Comando de Django ejecutado correctamente."))
